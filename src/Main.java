@@ -35,13 +35,25 @@ public class Main {
 
             // Compare moves and print result
             if (playerA.equalsIgnoreCase("R") && playerB.equalsIgnoreCase("S")) {
-                System.out.println("Rock breaks Scissors - Player A wins");
+                System.out.println("Rock breaks Scissors – Player A wins");
 
             } else if (playerA.equalsIgnoreCase("P") && playerB.equalsIgnoreCase("R")) {
-                System.out.println("Paper covers Rock - Player A wins");
+                System.out.println("Paper covers Rock – Player A wins");
 
             } else if (playerA.equalsIgnoreCase("S") && playerB.equalsIgnoreCase("P")) {
-                System.out.println("Scissors cuts Paper - Player A wins");
+                System.out.println("Scissors cuts Paper – Player A wins");
+
+            } else if (playerB.equalsIgnoreCase("R") && playerA.equalsIgnoreCase("S")) {
+                System.out.println("Rock breaks Scissors – Player B wins");
+
+            } else if (playerB.equalsIgnoreCase("P") && playerA.equalsIgnoreCase("R")) {
+                System.out.println("Paper covers Rock – Player B wins");
+
+            } else if (playerB.equalsIgnoreCase("S") && playerA.equalsIgnoreCase("P")) {
+                System.out.println("Scissors cuts Paper – Player B wins");
+            } else if (playerA.equalsIgnoreCase(playerB)) {
+
+
 
             } else if (playerA.equalsIgnoreCase("S") && playerB.equalsIgnoreCase("S")) {
                 System.out.println("Scissors vs Scissors it's a Tie!");
